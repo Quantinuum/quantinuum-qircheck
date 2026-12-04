@@ -7,8 +7,8 @@ This repository contains the quantinuum_qircheck package.
 
 ## Getting started
 
-`quantinuum_qircheck` is available for Python 3.10, 3.11 and 3.12, on Linux, MacOS
-and Windows. To install, run:
+`quantinuum_qircheck` is available for Python 3.10 and later, tested on 3.10
+to 3.14, on Linux, MacOS and Windows. To install, run:
 
 ```shell
 pip install quantinuum_qircheck
